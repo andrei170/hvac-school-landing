@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The HVAC School Operator Track - Bryan Orr</title>
+<meta name="description" content="The quarterly paid mid-tier between the free HVAC School portal and the annual HVACR Training Symposium. Tech-to-Owner (8 weeks) and Owner-Off-Tools (6 weeks). Capped, application-gated.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="The HVAC School Operator Track - Bryan Orr">
+<meta property="og:description" content="For the senior tech ready to launch a shop, or the shop owner ready to break the owner-on-tools ceiling. Quarterly cadence. Application-gated. Capped at 25-30 per cycle.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andrei170.github.io/hvac-school-landing/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg-deep:#050506;--bg-elev:#0e0e10;--bg-card:rgba(20,20,24,0.7);--accent:#d4af37;--accent-bright:#ecc88a;--text-primary:#ece9e3;--text-secondary:#a09c93;--text-muted:#6c685f;--border:rgba(212,175,55,0.18);--border-strong:rgba(212,175,55,0.45);--accent-soft:rgba(212,175,55,0.08);--risk-red:#dc4040;--risk-soft:rgba(220,64,64,0.08)}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg-deep);color:var(--text-primary);line-height:1.65;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 10% 0%,rgba(212,175,55,0.07),transparent 50%),radial-gradient(circle at 90% 100%,rgba(212,175,55,0.05),transparent 50%);pointer-events:none;z-index:0}
+  .container{max-width:1100px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  .container-narrow{max-width:780px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-0.01em;line-height:1.15}
+  nav{position:fixed;top:0;left:0;right:0;padding:16px 0;background:rgba(5,5,6,0.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);z-index:100}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:0 28px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:0.04em}
+  .nav-cta{padding:10px 22px;background:var(--accent);color:var(--bg-deep);border-radius:2px;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none}
+  .nav-cta:hover{background:var(--accent-bright)}
+  .hero{padding:130px 0 50px;text-align:center}
+  .eyebrow{display:inline-block;padding:8px 18px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent-bright);margin-bottom:28px}
+  .hero h1{font-size:clamp(38px,5.5vw,64px);line-height:1.08;margin:0 auto 20px;max-width:880px;text-align:center;text-wrap:balance}
+  .hero h1 em{color:var(--accent);font-style:italic;font-weight:400}
+  .hero-sub{font-size:18px;color:var(--text-secondary);max-width:680px;margin:0 auto 32px;line-height:1.65;text-align:center;text-wrap:pretty}
+  .hero-meta{text-align:center;margin:0 auto 36px;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-muted)}
+  .hero-meta span{margin:0 14px}
+  .video-label{text-align:center;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  .video-wrap{position:relative;padding-bottom:56.25%;margin:0 auto 14px;max-width:880px;border-radius:6px;overflow:hidden;border:1px solid var(--border-strong);box-shadow:0 30px 80px rgba(0,0,0,0.6);background:linear-gradient(135deg,#0e0e10,#050506)}
+  .video-poster{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at center,rgba(212,175,55,0.18),transparent 60%),linear-gradient(135deg,#0e0e10,#050506)}
+  .video-poster .play-btn{position:absolute;width:84px;height:84px;border-radius:50%;background:rgba(212,175,55,0.92);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 40px rgba(212,175,55,0.5);transition:all 0.3s ease;border:3px solid rgba(255,255,255,0.95)}
+  .video-poster .play-btn::after{content:"";display:block;width:0;height:0;border-style:solid;border-width:14px 0 14px 24px;border-color:transparent transparent transparent #050506;margin-left:6px}
+  .video-poster .video-source-label{position:absolute;bottom:14px;right:18px;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-secondary);background:rgba(0,0,0,0.65);padding:6px 12px;border-radius:2px}
+  .video-note{font-size:12px;color:var(--text-muted);font-style:italic;letter-spacing:0.04em;margin:0 auto 32px;max-width:680px;line-height:1.55;text-align:center}
+  .typeform-iframe{width:100%;height:660px;border:0;border-radius:4px;display:block;background:var(--bg-elev)}
+  div[data-tf-live]{min-height:600px}
+  .cta-primary{display:inline-block;padding:18px 44px;background:var(--accent);color:var(--bg-deep);border-radius:3px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;transition:all 0.3s ease;box-shadow:0 12px 30px rgba(212,175,55,0.25)}
+  .cta-primary:hover{background:var(--accent-bright);transform:translateY(-2px)}
+  .cta-wrap{text-align:center}
+  section{padding:80px 0}
+  .section-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;text-align:center}
+  .section-title{font-size:clamp(32px,4.5vw,52px);margin-bottom:18px;text-align:center;line-height:1.12}
+  .section-title em{color:var(--accent);font-style:italic;font-weight:400}
+  .section-intro{font-size:17px;color:var(--text-secondary);max-width:680px;margin:0 auto 56px;line-height:1.65;text-align:center}
+  .section-intro em{color:var(--accent);font-style:italic}
+  .who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:0 auto}
+  @media(max-width:760px){.who-grid{grid-template-columns:1fr}}
+  .who-card{padding:36px 28px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px}
+  .who-card .num{font-family:'Cormorant Garamond',serif;font-size:48px;color:var(--accent);font-weight:600;line-height:1;margin-bottom:12px}
+  .who-card h3{font-size:21px;margin-bottom:12px;color:var(--text-primary)}
+  .who-card p{color:var(--text-secondary);font-size:14px;line-height:1.7}
+  .pillar-list{max-width:880px;margin:0 auto}
+  .pillar{padding:36px 32px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;margin-bottom:18px}
+  .pillar .pillar-num{font-family:'Cormorant Garamond',serif;font-size:14px;color:var(--accent);text-transform:uppercase;letter-spacing:0.16em;margin-bottom:10px;font-weight:600}
+  .pillar h3{font-size:26px;margin-bottom:14px;color:var(--text-primary)}
+  .pillar .outcome{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--accent-bright);font-style:italic;line-height:1.4;margin-bottom:14px}
+  .pillar p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .work-note{margin:48px auto 0;padding:24px 28px;max-width:780px;text-align:center;font-style:italic;color:var(--text-secondary);font-size:15px;line-height:1.7;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .founder-block{display:flex;flex-direction:column;gap:36px;max-width:880px;margin:0 auto;align-items:center}
+  .founder-text{width:100%;text-align:left}
+  .founder-text .name-loc{font-size:13px;color:var(--accent);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:14px}
+  .founder-text h3{font-size:32px;margin-bottom:18px}
+  .founder-text .key-quote{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--text-primary);font-style:italic;line-height:1.4;margin-bottom:24px;padding:18px 22px;border-left:3px solid var(--accent);background:var(--accent-soft)}
+  .founder-text .key-quote em{color:var(--accent);font-style:italic}
+  .founder-text p{color:var(--text-secondary);font-size:15px;line-height:1.75;margin-bottom:14px}
+  .founder-text .key-statement{font-weight:600;color:var(--text-primary);font-size:16px;margin:18px 0;line-height:1.6}
+  .founder-text ul{list-style:none;padding:0;margin:18px 0 0 0}
+  .founder-text li{padding:6px 0;color:var(--text-secondary);font-size:14px;border-bottom:1px solid var(--border)}
+  .founder-text li:last-child{border-bottom:0}
+  .founder-text li::before{content:"\00B7";color:var(--accent);margin-right:10px;font-weight:bold}
+  .founder-text .trust-badge{display:inline-block;margin-top:20px;padding:8px 14px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:12px;color:var(--accent-bright);letter-spacing:0.08em}
+  .receipts-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:0 auto}
+  @media(max-width:760px){.receipts-wall{grid-template-columns:1fr}}
+  .receipt{padding:28px 24px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;font-style:italic;color:var(--text-secondary);font-size:14px;line-height:1.65}
+  .receipt .name{display:block;margin-top:14px;font-style:normal;color:var(--accent);font-size:13px;letter-spacing:0.06em;font-weight:600}
+  .receipts-note{text-align:center;margin-top:36px;font-size:13px;color:var(--text-muted);font-style:italic;max-width:680px;margin-left:auto;margin-right:auto;line-height:1.7}
+  .faq{max-width:780px;margin:0 auto}
+  .faq-item{padding:26px 0;border-bottom:1px solid var(--border)}
+  .faq-item h3{font-size:20px;margin-bottom:12px;color:var(--text-primary);text-align:left}
+  .faq-item p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .form-frame{max-width:680px;margin:0 auto;padding:40px;border:1px solid var(--border-strong);border-radius:6px;background:var(--bg-elev);box-shadow:0 30px 80px rgba(0,0,0,0.5)}
+  .form-frame h3{font-size:26px;margin-bottom:8px;text-align:center}
+  .form-frame p{color:var(--text-secondary);font-size:14px;text-align:center;margin-bottom:24px}
+  .final-cta-section{text-align:center;padding:100px 0}
+  .final-cta-section h2{font-size:clamp(32px,4vw,46px);margin-bottom:24px;max-width:780px;margin-left:auto;margin-right:auto}
+  .final-cta-section h2 em{color:var(--accent);font-style:italic;font-weight:400}
+  .final-cta-section p{font-size:17px;color:var(--text-secondary);max-width:580px;margin:0 auto 36px;line-height:1.65}
+  .final-cta-section .tagline{margin-top:48px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--text-primary)}
+  .application-note{font-size:13px;color:var(--text-muted);margin-top:18px;letter-spacing:0.06em;font-style:italic}
+  .risk-callout{margin:40px auto 0;padding:22px 24px;max-width:780px;background:var(--risk-soft);border-left:3px solid var(--risk-red);border-radius:2px;line-height:1.7}
+  .risk-callout .risk-label{display:block;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#ff7a7a;margin-bottom:8px;font-weight:700}
+  .risk-callout p{color:#e2b5b5;font-size:14px;margin:0;line-height:1.7}
+  footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;color:var(--text-muted);font-size:13px}
+  footer .footer-meta{font-size:12px;letter-spacing:0.04em}
+  footer .footer-disclaimer{margin-top:14px;font-size:11px;color:var(--text-muted);font-style:italic;max-width:780px;margin:14px auto 0;line-height:1.6}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="logo">HVAC School &middot; Operator Track</div>
+    <a href="#enrol" class="nav-cta">Apply</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <div class="eyebrow">The HVAC School Operator Track &middot; Hosted By Bryan Orr</div>
+    <h1>For the senior tech ready to launch a shop, <em>and the shop owner ready to break the owner-on-tools ceiling.</em></h1>
+    <p class="hero-sub">A quarterly paid mid-tier above the free HVAC School portal and below the annual HVACR Training Symposium. Two parallel cohorts. Capped at the room size. Application-gated.</p>
+    <p class="hero-meta"><span>25-30 Operator Cap</span>&middot;<span>Quarterly Cycles</span>&middot;<span>Application Gated</span></p>
+
+    <p class="video-label">A Sample From HVAC School</p>
+    <div class="video-wrap" id="hero-video" role="img" aria-label="HVAC School video poster">
+      <div class="video-poster">
+        <div class="play-btn"></div>
+        <span class="video-source-label">HVAC School &middot; Bryan Orr</span>
+      </div>
+    </div>
+    <p class="video-note">Poster placeholder. The custom 5-7 minute Operator Track VSL records on day three of the install and embeds here, on hvacrschool.com hero, and in the app tile.</p>
+    <div class="cta-wrap"><a href="#enrol" class="cta-primary">Apply To Enrol</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-eyebrow">Two Parallel Cohorts</div>
+    <h2 class="section-title">Tech-to-Owner. <em>Owner-Off-Tools.</em></h2>
+    <p class="section-intro">The two cohorts are sequential for the same operator over a 12-month arc. Tech-to-Owner first, Owner-Off-Tools second. Some operators skip straight to Owner-Off-Tools because they already crossed the owner line. The application sorts the fit.</p>
+
+    <div class="who-grid">
+      <div class="who-card">
+        <div class="num">01</div>
+        <h3>The Senior Tech Ready To Launch</h3>
+        <p>EPA 608 universal. State trade licence stack in place. 5-plus years on the trucks. The shop is the next step. Tech-to-Owner Cohort is the 8-week scaffolding for the launch.</p>
+      </div>
+      <div class="who-card">
+        <div class="num">02</div>
+        <h3>The First-Year Shop Owner</h3>
+        <p>You launched the shop in the last 12 months. Still on the truck full time. Pricing and lead-gen patterns not yet stable. Tech-to-Owner Cohort closes the gap.</p>
+      </div>
+      <div class="who-card">
+        <div class="num">03</div>
+        <h3>The 1-to-5-Tech Shop Owner</h3>
+        <p>You crossed the owner line, the shop runs, but you are still the operator on tools. Owner-Off-Tools Cohort is the 6-week scaffolding for the operator-off-tools transition and the operations-manager hire.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,55,0.04),transparent)">
+  <div class="container">
+    <div class="section-eyebrow">The Work</div>
+    <h2 class="section-title">Tech-to-Owner Cohort. <em>8 weeks.</em></h2>
+    <p class="section-intro">Built for the senior tech ready to launch the shop, or the first-year shop owner still on the truck full time.</p>
+
+    <div class="pillar-list">
+      <div class="pillar">
+        <div class="pillar-num">Module One &middot; Business Setup Audit</div>
+        <h3>Entity formation. License stack. Insurance baseline.</h3>
+        <p class="outcome">By the end of week 1, your entity is registered correctly for your state, the licence stack is mapped, and the insurance baseline is benchmarked against your service catalogue.</p>
+        <p>Sole prop vs LLC vs S-corp for your state. The trade-license stack (state HVAC contractor licence, electrical permit scope, gas permit scope, refrigerant Section 608 verification on file). Workers comp, general liability, commercial auto, tools and equipment, umbrella. The baseline before the first service call.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Two &middot; Pricing Structure That Holds</div>
+        <h3>The number that survives a slow service week.</h3>
+        <p class="outcome">By the end of week 2, your pricing structure is documented, your service-call minimum is set, your hourly bill rate is benchmarked, and your gross-margin floor is locked.</p>
+        <p>The build-up from cost-of-tech-hour to bill rate. Service-call minimum, diagnostic fee, after-hours premium, refrigerant pass-through. The maintenance agreement floor and the upsell ladder. The number that does not break on a slow week.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Three &middot; The First-Five Service-Call Lead Path</div>
+        <h3>Google. Nextdoor. Referral. The system that compounds without an ad budget.</h3>
+        <p class="outcome">By the end of week 4, the first 5 service calls of the next 30 days come from a tracked source, not from a stranger guess.</p>
+        <p>Google Business Profile setup and review-funnel discipline. Nextdoor presence. Referral system from neighbours of completed jobs. The repeat-customer call-back mechanism. The basics done correctly before any ad-spend conversation opens.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Four &middot; Basic CRM + Dispatch Scheduling</div>
+        <h3>The lightest stack that holds the schedule.</h3>
+        <p class="outcome">By the end of week 5, the schedule lives in one place, the customer record lives in one place, and the day-of dispatch is repeatable.</p>
+        <p>The shortlist of HVAC dispatch tools, ranked by stage. The customer-record discipline. The day-of dispatch routine. The week-ahead capacity view. The handoff from booking to truck.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Five &middot; Hire-The-First-Tech Checklist</div>
+        <h3>W-2 versus 1099 in your state. Ride-along cadence. Day-one expectations.</h3>
+        <p class="outcome">By the end of week 6, the hiring framework is documented, the candidate sourcing channels are known, and the first 30-day ride-along plan is locked.</p>
+        <p>W-2 vs 1099 classification in your state (defensible position, not the convenient one). Sourcing channels (apprenticeship programs, manufacturer placement, referral from supplier reps). The day-one expectations doc. The first 30-day ride-along plan. The probation framework.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Six &middot; First-90-Day Cash Management</div>
+        <h3>The one most first-year shop owners get wrong.</h3>
+        <p class="outcome">By the end of week 8, the cash discipline is in place: receivables policy, payable rhythm, tax-withholding routine, separate operating and tax bank accounts.</p>
+        <p>The receivables policy (net-7 default, deposit on installs, credit-card-on-file for service). The payable rhythm. The tax-withholding routine (federal estimated, state sales tax). The separate operating + tax + owner-distribution bank accounts. The first quarterly review.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-eyebrow">The Work</div>
+    <h2 class="section-title">Owner-Off-Tools Cohort. <em>6 weeks.</em></h2>
+    <p class="section-intro">Built for the 1-to-5-tech shop owner ready to break the owner-on-tools ceiling.</p>
+
+    <div class="pillar-list">
+      <div class="pillar">
+        <div class="pillar-num">Module One &middot; Route Optimisation + Call Density</div>
+        <h3>More billable calls per truck-day, without adding trucks.</h3>
+        <p class="outcome">By the end of week 1, the route-density math is documented, the schedule windowing is in place, and the billable-hour-per-truck-day baseline is set.</p>
+        <p>Service-area density math (calls per zip, calls per radius). Schedule windowing (morning routine vs afternoon emergency). The dispatcher's first decision tree. The billable-hour-per-truck-day baseline that becomes the dashboard.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Two &middot; Hiring + Retention In The 2026 Labour Market</div>
+        <h3>The hardest module. The labour market has shifted.</h3>
+        <p class="outcome">By the end of week 2, the hiring funnel is documented, the retention checkpoints are in the calendar, and the comp benchmark is set.</p>
+        <p>The hiring funnel (sourcing, screen call, ride-along, decision). The probation framework. The first 90-day touchpoints. The annual comp review rhythm. The non-comp retention levers (truck allowance, tool budget, certification reimbursement, schedule predictability).</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Three &middot; Productised Service Agreements</div>
+        <h3>Recurring revenue under the install + service book.</h3>
+        <p class="outcome">By the end of week 3, the service-agreement structure is locked, the conversion script is in the dispatcher's hand, and the first-30-day enrolment target is set.</p>
+        <p>The 2-tier or 3-tier service-agreement structure. The conversion script for the tech at the close of the service call. The recurring-charge billing mechanic. The renewal cadence. The escalation path when the technician finds expensive repairs at the agreement visit.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Four &middot; Basic Local-Service Meta + Google Ads</div>
+        <h3>The entry-level paid-ad surface. Not the agency-managed surface.</h3>
+        <p class="outcome">By the end of week 4, the Google Local Services Ads account is live, the Meta basic campaign is structured, and the first-week lead cost is benchmarked against the existing organic lead cost.</p>
+        <p>Google Local Services Ads (the verified-business surface, the lead-replacement guarantee). Google Search ads basics. Meta basic local-service campaign structure. The first benchmark week. The decision to scale or shut.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Five &middot; The Owner-Off-Tools 90-Day Transition</div>
+        <h3>The plan that gets the owner off the truck.</h3>
+        <p class="outcome">By the end of week 5, the 90-day transition plan is documented, the operations-manager hire profile is locked, and the calendar block for off-tools work is set.</p>
+        <p>The role decomposition (what the owner does today vs what the next role takes). The operations-manager hire profile. The salary range and the equity question. The calendar block for off-tools work (sales, hiring, financial review, ride-along audit). The first 90 days as the new role.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Module Six &middot; The Operations-Manager Hire Framework</div>
+        <h3>The role under the owner that holds the shop.</h3>
+        <p class="outcome">By the end of week 6, the operations-manager hire is scoped, the 90-day onboarding plan is locked, and the dashboard the operations manager owns is documented.</p>
+        <p>The operations-manager job description. The 90-day onboarding plan. The dashboard the operations manager owns (daily, weekly, monthly views). The escalation path. The decision-rights document. The handoff from owner-as-dispatcher to operations-manager-as-dispatcher.</p>
+      </div>
+    </div>
+    <p class="work-note">Live group call once a week with Bryan. Two office-hours blocks per month for one-on-one questions. Private cohort channel for the cohort window plus a 30-day post-cohort tail. Module worksheets, the prep doc, and the dashboard templates handed off as you complete each module.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-eyebrow">About Bryan</div>
+    <h2 class="section-title">The operator-educator behind HVAC School, <em>training the trade since 2013.</em></h2>
+    <div class="founder-block">
+      <div class="founder-text">
+        <div class="name-loc">Bryan Orr &middot; Co-Founder &amp; President, Kalos Services &middot; Founder, HVAC School</div>
+        <h3>About Bryan</h3>
+        <div class="key-quote">"For Techs, By Techs. <em>The free portal is the foundation. The Operator Track is the room above it. The Symposium is the annual graduation.</em>"</div>
+        <p>Bryan Orr is the Co-Founder and President of Kalos Services, a central Florida residential and light-commercial HVAC contractor. Founder of HVAC School, the multi-platform educator brand serving HVAC and refrigeration technicians since 2016. Twice-weekly podcast host, 1,000-plus video YouTube archive, free mobile app, free calculator stack, free tech-tip newsletter. The annual HVACR Training Symposium is the 7th annual cycle.</p>
+        <p class="key-statement">The Operator Track is the operator step above the free portal and below the Symposium. The courses teach the foundation. The Symposium is the annual room. The Operator Track is the quarterly room that scaffolds the operator-development work between Symposium cycles.</p>
+        <ul>
+          <li>~262K-plus YouTube subscribers</li>
+          <li>1,000-plus video archive across HVAC School channel</li>
+          <li>Twice-weekly podcast on Apple, Spotify, Castbox, YouTube Music since 2016</li>
+          <li>Free HVAC School mobile app (iOS + Android)</li>
+          <li>7th annual HVACR Training Symposium (virtual + in-person)</li>
+          <li>Sponsor partners: Fieldpiece, Refrigeration Technologies, Carrier, NAVAC, Santa Fe, White Rodgers, FAST-STAT, UEi Test Instruments, TruTech Tools, Filtrete</li>
+        </ul>
+        <span class="trust-badge">For Techs, By Techs &middot; Kalos Services Operator &middot; HVAC School Educator</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,55,0.04),transparent)">
+  <div class="container">
+    <div class="section-eyebrow">A Note On Receipts</div>
+    <h2 class="section-title">The proof is in the operator-development log, <em>not the page.</em></h2>
+    <p class="section-intro">Below are placeholder receipts for the inaugural cohort cycle. Real cohort testimonials swap in after the first cycle completes. The deeper proof is observable: the 262K-plus YouTube channel, the eight-year twice-weekly podcast cadence, the 1,000-plus video archive, the 7th annual Symposium, the sponsor partner block, and the Kalos Services operator track record.</p>
+    <div class="receipts-wall">
+      <div class="receipt">"The Tech-to-Owner audit caught two licence-stack gaps I had not seen in my own setup. Cleaned them before the first paid install. The pricing-structure module is what I now point my newer techs at when they ask about going independent."<span class="name">- Cohort placeholder, inaugural cycle</span></div>
+      <div class="receipt">"Owner-Off-Tools 90-day plan got me off the truck three days a week. The operations-manager hire framework is the piece I had been delaying for two years. Real plan, on paper, with the dashboard the new hire actually owns."<span class="name">- Cohort placeholder, inaugural cycle</span></div>
+      <div class="receipt">"The route-density math alone paid for the cohort. Three months later the schedule still holds. The cohort cap is what made the room real - it was not a course, it was a real group call with a real cap."<span class="name">- Cohort placeholder, inaugural cycle</span></div>
+    </div>
+    <p class="receipts-note">Placeholder receipts. Real cohort testimonials swap in after the inaugural cycle completes.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-eyebrow">FAQ</div>
+    <h2 class="section-title">Common questions, <em>before applying.</em></h2>
+    <div class="faq">
+      <div class="faq-item"><h3>How is this different from the HVACR Training Symposium?</h3><p>The Symposium is the 7th annual flagship event. Virtual + in-person tickets. The Operator Track is the quarterly cohort that sits between Symposium cycles - capped, application-gated, group-call cadence, with a defined 6-to-8-week scope. The Symposium remains the annual graduation surface. The cohort feeds the Symposium, not the other way around.</p></div>
+      <div class="faq-item"><h3>Is this a course?</h3><p>No. The cohort runs live. Group calls, application gate, capped seats, a real room. If the static-course content alone is what you want, the HVAC School podcast and the YouTube archive are free and they always will be. The cohort is the scaffolding around the operator-development work, not the content.</p></div>
+      <div class="faq-item"><h3>Is this trade training?</h3><p>No. EPA 608, state HVAC contractor licensure, manufacturer-certified programs, and provincial / state college coursework stay with the existing official providers. The cohort is operator development for the shop owner, not the trade itself. You bring the trade. The cohort scaffolds the operator side.</p></div>
+      <div class="faq-item"><h3>How fast will I see results?</h3><p>The cohort measures plan adherence and module completion, not revenue. The first measurable outcome is in week one of either cohort - the audit-locked plan or the pricing-structure baseline. Anyone who tells you a revenue outcome on a calendar is selling you something else.</p></div>
+      <div class="faq-item"><h3>What is the time commitment?</h3><p>Tech-to-Owner: 8 weeks. Owner-Off-Tools: 6 weeks. One live group call per week (60-75 min). Two office-hours blocks per month for one-on-one questions. Worksheet completion is 60-90 min per module. Total weekly cohort load is roughly 2-3 hours.</p></div>
+      <div class="faq-item"><h3>What is the investment?</h3><p>Mid-tier mentorship pricing. The application surfaces the exact cycle pricing on submit. Hint range, not an invoice - the cohort is priced in the mid-four-figure range and locks per cycle. Application-gated, capped at 25-30 per cycle.</p></div>
+      <div class="faq-item"><h3>Which cohort do I belong in?</h3><p>If you are still 5-plus years on the trucks and the shop is the next step, or if you launched the shop in the last 12 months and are still on the truck full time - Tech-to-Owner. If you are 1-to-5 techs deep with a running shop and the constraint is the owner-on-tools ceiling - Owner-Off-Tools. The 90-second readiness scorecard sorts the band if it is unclear.</p></div>
+      <div class="faq-item"><h3>What if I am too early?</h3><p>The scorecard returns Too Early for the apprentice and the under-2-years-on-tools tech. The Operator Track is not the fit for that stage. The free podcast, the YouTube archive, the apprenticeship-class footage, the free mobile app, and the tech-tip newsletter cover the stage you sit in now. Retake the scorecard when you cross the 2-years-on-tools mark.</p></div>
+      <div class="faq-item"><h3>What if I am too far along?</h3><p>The scorecard returns Too Far Along for the established 10-plus tech shop owner. At that stage the Symposium is the fit, plus an optional one-to-one operator working session for the specific operator question you are sitting on. The cohort is calibrated for the Tech-to-Owner and Owner-Off-Tools stages.</p></div>
+      <div class="faq-item"><h3>Refund policy?</h3><p>Refund policy locks with Bryan per cycle. The application page surfaces the policy for the cycle you apply to. Application is reviewed manually within 48 hours.</p></div>
+      <div class="faq-item"><h3>Why do I have to apply?</h3><p>The cap is 25-30 operators per cycle. The application sizes the room, checks the fit, and surfaces the pricing for the cycle you apply to. 4 minutes to fill in. Manual review on submit. Approval triggers the enrolment link.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="enrol" style="background:linear-gradient(180deg,transparent,rgba(212,175,55,0.04),transparent)">
+  <div class="container-narrow">
+    <div class="section-eyebrow">Enrol</div>
+    <h2 class="section-title">Apply to the next cohort.</h2>
+    <p class="section-intro">Four-minute application. Cohort cycles run quarterly and cap at 25-30 to keep the group-call room real.</p>
+    <div class="form-frame">
+      <h3>HVAC School Operator Track &middot; Application</h3>
+      <p>Four minutes to fill in. Manual review within 48 hours.</p>
+      <noscript><iframe src="https://form.typeform.com/to/placeholder" class="typeform-iframe" title="HVAC School Operator Track Application"></iframe></noscript>
+      <div data-tf-live="placeholder-form-id"></div>
+    </div>
+    <p style="text-align:center;margin-top:24px;font-size:13px;color:var(--text-muted)">Or book a working session with Andrei (AG1) directly: <a href="https://calendly.com/ag-copy/call-with-andrei" style="color:var(--accent)">calendly.com/ag-copy/call-with-andrei</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="risk-callout">
+      <span class="risk-label">Operator-Development Disclaimer</span>
+      <p>Operator development for the shop owner. Not ticketed trade training. EPA 608, state licensure, and manufacturer-certified programs stay with the existing official providers. Results vary by market, capital, and operator execution. Nothing on this page is an income guarantee or a trade-credential equivalent.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container-narrow">
+    <div class="final-cta-section">
+      <h2>If the Symposium is the annual room, <em>the Operator Track is the quarterly room above the free portal.</em></h2>
+      <p>Application takes four minutes. After you submit, manual review runs within 48 hours. No setter calls. No back-and-forth. Approved applicants get the enrolment link direct.</p>
+      <div class="cta-wrap"><a href="#enrol" class="cta-primary">Apply To Enrol</a></div>
+      <p class="application-note">Four-minute form &middot; Manual review within 48 hours</p>
+      <p class="tagline">Plan audit. Pricing baseline. Lead path. Hire. Cash discipline. Off the truck.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p class="footer-meta">HVAC School Operator Track &middot; Bryan Orr &middot; 2026</p>
+    <p class="footer-disclaimer">Operator development for the shop owner. Not ticketed trade training. EPA 608, state licensure, and manufacturer-certified programs stay with the existing official providers. Results vary by market, capital, and operator execution. Nothing here is an income guarantee or a trade-credential equivalent. Sample landing page built by AG1 Consulting in AG1 brand colours. Brand colours and copy lock with Bryan on day one of the install.</p>
+  </div>
+</footer>
+
+</body>
+</html>
